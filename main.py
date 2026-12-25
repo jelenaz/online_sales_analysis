@@ -20,3 +20,4 @@ manager1.add_product(product6)     # dodavanje proizvoda
 manager1.show_all_products()      # prikaz svih proizovoda
 value = manager1.total_value()    # racuna ukupnu vrednost inventara
 print(f"Ukupna vrednost inventara je {value}")  # prikaz ukupne vrednosti inventara
+manager1.remove_product("kiwi")   # uklanja proizvod "kiwi" i ispisuje dosputpne proizvode
