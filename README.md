@@ -55,13 +55,13 @@ Upravlja inventarom. Lista dostupnih proizvoda čuva se u atributu `products`.
 
 ### Cart
 
-Upravlja korpom kupca. Lista proizvoda u korpi čuva se u atributu `products`.
+Upravlja korpom kupca. Lista proizvoda u korpi čuva se u atributu `cart_items`.
 
 | Metod | Opis |
 |---|---|
-| `add_product_cart(product)` | Dodaje proizvod u korpu i vraća ažuriranu listu. |
-| `total_cart_value()` | Vraća ukupnu vrednost korpe, tj. iznos za naplatu. |
-| `cart_items()` | Ispisuje sadržaj korpe. |
+| `add_product_cart(product, quantity)` | Dodaje proizvod i kolicinu u korpu i vraća ažuriranu listu. |
+| `total_cart_value()` | Vraća ukupnu vrednost korpe, tj. iznos za naplatu. (sabira: proizvod cena x kolicina za sve sto je u korpi) |
+| `display_cart_items()` | Ispisuje sadržaj korpe. |
 
 ## Tok programa
 
@@ -69,7 +69,7 @@ Datoteka `main.py`:
 
 1. kreira šest proizvoda i dodaje ih u instancu klase `ProductManager`
 2. uklanja jedan proizvod iz inventara prema imenu
-3. kreira instancu klase `Cart` i dodaje u nju tri nasumična proizvoda
+3. kreira instancu klase `Cart` i pomocu funkcije add_random_cart dodaje u nju tri nasumična proizvoda, uz smanjenje zaliha
 4. ispisuje sadržaj korpe i ukupan iznos za naplatu
 
 ## Git grane
@@ -85,4 +85,4 @@ Datoteka `main.py`:
 Pored uobičajenih Python datoteka, `.gitignore` isključuje iz praćenja:
 
 - `config.json`, jer sadrži API ključeve i poverljive podatke
-- direktorijum `Screen_shots`, u kome se nalaze snimci ekrana
+- direktorijum `screen_shots`, u kome se nalaze snimci ekrana
