@@ -1,4 +1,6 @@
 # Byte-compiled / optimized / DLL files
+config.json
+/screen_shots
 __pycache__/
 *.py[codz]
 *$py.class
